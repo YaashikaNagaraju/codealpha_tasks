@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LinguaAI - Language Translator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🌍 LinguaAI</h1>
+            <p>Break language barriers with intelligent translation.</p>
+        </header>
+
+        <div class="translator-box">
+
+            <div class="language-section">
+
+                <div class="language-header">
+                    <label for="sourceLanguage">Translate From</label>
+
+                    <select id="sourceLanguage">
+                        <option value="en">English</option>
+                        <option value="ta">Tamil</option>
+                        <option value="hi">Hindi</option>
+                        <option value="fr">French</option>
+                        <option value="es">Spanish</option>
+                        <option value="de">German</option>
+                        <option value="ja">Japanese</option>
+                        <option value="ko">Korean</option>
+                        <option value="zh-CN">Chinese</option>
+                        <option value="ar">Arabic</option>
+                        <option value="ml">Malayalam</option>
+                        <option value="te">Telugu</option>
+                    </select>
+                </div>
+
+                <textarea
+                    id="inputText"
+                    placeholder="Enter text to translate..."
+                    maxlength="5000"
+                ></textarea>
+
+                <div class="text-footer">
+                    <span id="inputCount">0 / 5000</span>
+                    <button onclick="clearInput()" class="small-btn">Clear</button>
+                </div>
+
+            </div>
+
+            <button class="swap-btn" onclick="swapLanguages()" title="Swap Languages">
+                ⇄
+            </button>
+
+            <div class="language-section">
+
+                <div class="language-header">
+                    <label for="targetLanguage">Translate To</label>
+
+                    <select id="targetLanguage">
+                        <option value="ta">Tamil</option>
+                        <option value="en">English</option>
+                        <option value="hi">Hindi</option>
+                        <option value="fr">French</option>
+                        <option value="es">Spanish</option>
+                        <option value="de">German</option>
+                        <option value="ja">Japanese</option>
+                        <option value="ko">Korean</option>
+                        <option value="zh-CN">Chinese</option>
+                        <option value="ar">Arabic</option>
+                        <option value="ml">Malayalam</option>
+                        <option value="te">Telugu</option>
+                    </select>
+                </div>
+
+                <textarea
+                    id="outputText"
+                    placeholder="Translated text will appear here..."
+                    readonly
+                ></textarea>
+
+                <div class="text-footer">
+                    <span>Translation Output</span>
+                    <button onclick="copyTranslation()" class="small-btn">Copy</button>
+                </div>
+
+            </div>
+
+        </div>
+
+        <button id="translateBtn" onclick="translateText()">
+            ✨ Translate Text
+        </button>
+
+        <p id="status"></p>
+
+        <footer>
+            <p>Powered by MyMemory Translation API | CodeAlpha AI Internship</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
